@@ -12,6 +12,6 @@ final class DashboardController extends AbstractController
     public function index(): Response
     {
         // Return a simple response for demonstration
-        return new Response("Welcome to the dashboard! (Protected Area)");
+        return $this->render('base.html.twig');
     }
 }
